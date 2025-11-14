@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Multi-Purpose Chatbot</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Interactive Assistant</h1>
+      <div class="module-selector">
+        <button class="module-btn active" data-module="general">General</button>
+        <button class="module-btn" data-module="medical">Medical Assistant</button>
+        <button class="module-btn" data-module="academic">Academic Helper</button>
+        <button class="module-btn" data-module="coding">Code Assistant</button>
+      </div>
+    </header>
+
+    <div class="chat-container">
+      <div class="chat-messages" id="chatMessages">
+        <div class="bot-message">
+          <div class="message-content">
+            Hello! I'm your interactive assistant. Choose a module to get started!
+          </div>
+        </div>
+      </div>
+
+      <div class="input-container">
+        <div class="input-group">
+          <input type="text" id="messageInput" placeholder="Type your message here...">
+          <button id="sendButton">Send</button>
+        </div>
+        <div class="quick-actions" id="quickActions">
+          <!-- Dynamic quick actions based on module -->
+        </div>
+      </div>
+    </div>
+
+    <div class="visual-panel" id="visualPanel">
+      <!-- Dynamic visual content based on module -->
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

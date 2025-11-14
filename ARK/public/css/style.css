@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  height: 100vh;
+}
+
+.container {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.header {
+  background: #2c3e50;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.module-selector {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.module-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 20px;
+  background: #34495e;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.module-btn.active {
+  background: #e74c3c;
+}
+
+.chat-container {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.chat-messages {
+  overflow-y: auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.bot-message, .user-message {
+  max-width: 70%;
+  padding: 1rem;
+  border-radius: 15px;
+  margin: 0.5rem 0;
+}
+
+.user-message {
+  align-self: flex-end;
+  background: #3498db;
+  color: white;
+}
+
+.bot-message {
+  align-self: flex-start;
+  background: #ecf0f1;
+  color: #2c3e50;
+}
+
+.input-container {
+  padding: 1rem;
+  border-top: 1px solid #bdc3c7;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#messageInput {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #bdc3c7;
+  border-radius: 25px;
+  outline: none;
+}
+
+#sendButton {
+  padding: 0.75rem 1.5rem;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.quick-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.quick-action-btn {
+  padding: 0.5rem 1rem;
+  background: #95a5a6;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.visual-panel {
+  padding: 1rem;
+  background: #f8f9fa;
+  border-top: 1px solid #dee2e6;
+  min-height: 200px;
+}
+
+.step-container {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 0.5rem 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.step-number {
+  background: #e74c3c;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.5rem;
+}
